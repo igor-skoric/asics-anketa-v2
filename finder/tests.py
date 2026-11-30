@@ -52,7 +52,10 @@ class MarketRoutingTests(TestCase):
             self.assertNotContains(response, "G-NYDZMQX8C8")
             self.assertNotContains(response, "G-G04L3G3962")
             self.assertContains(response, '"gaIds": []')
-            self.assertContains(response, "METASPEED SKY TOKYO")
+        self.assertContains(serbia, "METASPEED SKY TOKYO")
+        self.assertContains(slovenia, "METASPEED SKY TOKYO")
+        self.assertContains(croatia, "GEL-PULSE 17")
+        self.assertNotContains(croatia, "METASPEED SKY TOKYO")
         self.assertContains(serbia, "PRONAĐI SVOJU PATIKU")
         self.assertContains(croatia, "PRONAĐI SVOJE TENISICE")
         self.assertContains(slovenia, "NAJDI SVOJE COPATE")
@@ -252,7 +255,7 @@ class SitePanelTests(TestCase):
             "variants-TOTAL_FORMS": str(len(variants) + len(extra or [])),
             "variants-INITIAL_FORMS": str(len(variants)),
             "variants-MIN_NUM_FORMS": "1",
-            "variants-MAX_NUM_FORMS": "10",
+            "variants-MAX_NUM_FORMS": "40",
         }
         if shoe.available:
             data["available"] = "on"

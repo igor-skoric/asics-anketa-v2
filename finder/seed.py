@@ -71,12 +71,17 @@ def seed_catalog(apps, schema_editor=None):
                 market=market,
                 path=paths[path_code],
             )
-            for index, key in enumerate(shoe_keys, start=1):
+            position = 1
+            for key in shoe_keys:
+                shoe = shoes.get(key)
+                if shoe is None:
+                    continue
                 RecommendationItem.objects.get_or_create(
                     recommendation=recommendation,
-                    shoe=shoes[key],
-                    defaults={"placement": "main", "position": index},
+                    shoe=shoe,
+                    defaults={"placement": "main", "position": position},
                 )
+                position += 1
             if path_code.startswith("trail/") and TRAIL_EXTRA in shoes:
                 RecommendationItem.objects.get_or_create(
                     recommendation=recommendation,

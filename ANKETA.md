@@ -58,24 +58,26 @@ Nedostupno na SI: `superblast`, `blazeblast`.
 
 Sledeća sezona (napomena klijenta): trail proširiti sa **TRABUCO**, **TRABUCO TERRA**, eventualno **SONOMA**.
 
-### Hrvatska (HR) — važi od 25.11.2026.
+### Hrvatska (HR) — važi od 30.11.2026.
 
-Izvor istine: `finder/data/hr/links.json`.
+Izvor istine: `finder/data/hr/links.json` (= klijentov `Linkovi za aplikaciju CRO.docx`).
 
-Klijentova CRO lista (`Linkovi za aplikaciju CRO.docx`) koristi **konkretne `sportvision.hr` product URL-ove** za modele koji već postoje u katalogu. Search/fallback ostaje `sportvision.hr/proizvodi/asics`.
+Svi CTA-ovi su **konkretni `sportvision.hr` product URL-ovi**. Search/fallback ostaje `sportvision.hr/proizvodi/asics`.
 
-Uvezeni iz CRO liste: gel-nimbus (+ TR), gel-cumulus, gel-kayano, gt-2000 (14/15 TR/GTX), novablast, dynablast, versablast, magic-speed, noosa-tri, trabuco-max. Nisu dodati novi modeli iz liste (GEL-PULSE, TRABUCO 14/GTX, TRABUCO TERRA). SUPERBLAST, METASPEED, BLAZEBLAST, FUJISPEED i METAFUJI TRAIL nisu u CRO listi — CTA ide na `sportvision.hr/proizvodi/asics`.
+Aktivni modeli: gel-nimbus (+ TR), gel-cumulus, **gel-pulse**, gel-kayano, gt-2000 (14/15 TR/GTX), novablast, dynablast, versablast, magic-speed, noosa-tri, trabuco-max, **trabuco 14 (+ GTX)**, **trabuco-terra**. Nedostupno na HR (nije u CRO listi): `superblast`, `metaspeed`, `blazeblast`, `fujispeed`, `metafuji-trail`.
 
 | # | Putanja | Modeli | Extra |
 |---|---|---|---|
-| 1 | Asfalt → Udobnost → Mekan korak | gel-nimbus, gel-cumulus, dynablast | — |
+| 1 | Asfalt → Udobnost → Mekan korak | gel-nimbus, gel-cumulus, gel-pulse | — |
 | 2 | Asfalt → Udobnost → Dodatni oslonac | gel-kayano, gt-2000 | — |
-| 3 | Asfalt → Brzina → Trening | superblast, novablast, noosa-tri, dynablast, versablast | — |
-| 4 | Asfalt → Brzina → Utrka | metaspeed, magic-speed, noosa-tri | — |
-| 5–6 | Trail → Zaštita → (oba terena) | trabuco-max | blazeblast |
-| 7–8 | Trail → Lakoća → (oba terena) | fujispeed, metafuji-trail | blazeblast |
+| 3 | Asfalt → Brzina → Trening | novablast, dynablast, versablast | — |
+| 4 | Asfalt → Brzina → Utrka | magic-speed, noosa-tri | — |
+| 5 | Trail → Zaštita → Neravan | trabuco-max, trabuco, trabuco-terra | — |
+| 6 | Trail → Zaštita → Prohodan | gel-nimbus, gt-2000 | — |
+| 7 | Trail → Lakoća → Neravan | trabuco, trabuco-terra | — |
+| 8 | Trail → Lakoća → Prohodan | gel-nimbus, gt-2000 | — |
 
-Razlika vs SI: HR zadržava **SUPERBLAST** i **BLAZEBLAST**; nema MEGABLAST.
+Razlika vs SI: HR nema MEGABLAST; trail ide na Trabuco liniju umesto Fuji/Metafuji; smooth trail koristi Nimbus TR / GT-2000 TR.
 
 ## Fajlovi po tržištu
 

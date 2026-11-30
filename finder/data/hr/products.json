@@ -10,8 +10,8 @@
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
     "store_sku": "1011C127-004",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 128,
+    "checked_at": "2026-11-30",
+    "available_size_count": 121,
     "store_product_url": "https://www.sportvision.hr/tenisice/1059527-asics-gel-nimbus-28",
     "variants": [
       {
@@ -22,7 +22,7 @@
         "filename": "variants/1011C127-004.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C127-004/images/1011C127-004.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1059527-asics-gel-nimbus-28",
-        "available_size_count": 11
+        "available_size_count": 9
       },
       {
         "id": "1024765",
@@ -32,7 +32,7 @@
         "filename": "variants/1011C127-003.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C127-003/images/1011C127-003.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1024765-asics-gel-nimbus-28",
-        "available_size_count": 10
+        "available_size_count": 9
       },
       {
         "id": "1077848",
@@ -52,7 +52,7 @@
         "filename": "variants/1011C127-405.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C127-405/images/1011C127-405.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1075436-asics-gel-nimbus-28",
-        "available_size_count": 16
+        "available_size_count": 15
       },
       {
         "id": "1025264",
@@ -62,7 +62,7 @@
         "filename": "variants/1011C127-400.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C127-400/images/1011C127-400.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1025264-asics-gel-nimbus-28",
-        "available_size_count": 9
+        "available_size_count": 8
       },
       {
         "id": "1024760",
@@ -72,7 +72,7 @@
         "filename": "variants/1011C127-001.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C127-001/images/1011C127-001.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1024760-asics-gel-nimbus-28",
-        "available_size_count": 10
+        "available_size_count": 9
       },
       {
         "id": "1059968",
@@ -92,7 +92,7 @@
         "filename": "variants/1011C216-300.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C216-300/images/1011C216-300.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1025133-asics-gel-nimbus-28-tr",
-        "available_size_count": 11
+        "available_size_count": 10
       },
       {
         "id": "1060178",
@@ -147,8 +147,8 @@
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
     "store_sku": "1011C143-250",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 48,
+    "checked_at": "2026-11-30",
+    "available_size_count": 49,
     "store_product_url": "https://www.sportvision.hr/tenisice/1077833-asics-gel-cumulus-28",
     "variants": [
       {
@@ -159,7 +159,7 @@
         "filename": "variants/1011C143-250.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C143-250/images/1011C143-250.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1077833-asics-gel-cumulus-28",
-        "available_size_count": 16
+        "available_size_count": 15
       },
       {
         "id": "1059537",
@@ -169,7 +169,7 @@
         "filename": "variants/1011C143-002.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C143-002/images/1011C143-002.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1059537-asics-gel-cumulus-28",
-        "available_size_count": 8
+        "available_size_count": 12
       },
       {
         "id": "1025269",
@@ -179,7 +179,7 @@
         "filename": "variants/1011C143-001.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C143-001/images/1011C143-001.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1025269-asics-gel-cumulus-28",
-        "available_size_count": 14
+        "available_size_count": 12
       },
       {
         "id": "1025294",
@@ -194,49 +194,49 @@
     ]
   },
   {
-    "key": "dynablast",
-    "model_name": "DYNABLAST 6",
-    "sku": "1011C245-001",
-    "filename": "dynablast.webp",
+    "key": "gel-pulse",
+    "model_name": "GEL-PULSE 17",
+    "sku": "1011C153-004",
+    "filename": "gel-pulse.webp",
     "source_url": "https://www.sportvision.hr/proizvodi/asics",
-    "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C245-001/images/1011C245-001.jpg.webp",
+    "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C153-004/images/1011C153-004.jpg.webp",
     "bytes": 0,
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
-    "store_sku": "1011C245-001",
+    "store_sku": "1011C153-004",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 36,
-    "store_product_url": "https://www.sportvision.hr/tenisice/1058502-asics-dynablast-6",
+    "checked_at": "2026-11-30",
+    "available_size_count": 34,
+    "store_product_url": "https://www.sportvision.hr/tenisice/1077838-asics-gel-pulse-17",
     "variants": [
       {
-        "id": "1058502",
-        "sku": "1011C245-001",
-        "gender": "men",
-        "color": "Crna",
-        "filename": "variants/1011C245-001.webp",
-        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C245-001/images/1011C245-001.jpg.webp",
-        "store_url": "https://www.sportvision.hr/tenisice/1058502-asics-dynablast-6",
-        "available_size_count": 13
-      },
-      {
-        "id": "1052524",
-        "sku": "1011C245-400",
+        "id": "1077838",
+        "sku": "1011C153-004",
         "gender": "men",
         "color": "Plava",
-        "filename": "variants/1011C245-400.webp",
-        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C245-400/images/1011C245-400.jpg.webp",
-        "store_url": "https://www.sportvision.hr/tenisice/1052524-asics-dynablast-6",
+        "filename": "variants/1011C153-004.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C153-004/images/1011C153-004.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1077838-asics-gel-pulse-17",
         "available_size_count": 13
       },
       {
-        "id": "1058612",
-        "sku": "1012C010-250",
+        "id": "1077853",
+        "sku": "1012B930-501",
         "gender": "women",
-        "color": "Bela",
-        "filename": "variants/1012C010-250.webp",
-        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1012C010-250/images/1012C010-250.jpg.webp",
-        "store_url": "https://www.sportvision.hr/tenisice/1058612-asics-dynablast-6",
-        "available_size_count": 10
+        "color": "Roze",
+        "filename": "variants/1012B930-501.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1012B930-501/images/1012B930-501.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1077853-asics-gel-pulse-17",
+        "available_size_count": 12
+      },
+      {
+        "id": "1024805",
+        "sku": "1012B930-700",
+        "gender": "women",
+        "color": "Roze",
+        "filename": "variants/1012B930-700.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1012B930-700/images/1012B930-700.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1024805-asics-gel-pulse-17",
+        "available_size_count": 9
       }
     ]
   },
@@ -251,8 +251,8 @@
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
     "store_sku": "1011C167-402",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 63,
+    "checked_at": "2026-11-30",
+    "available_size_count": 60,
     "store_product_url": "https://www.sportvision.hr/tenisice/1077843-asics-gel-kayano-33",
     "variants": [
       {
@@ -263,7 +263,7 @@
         "filename": "variants/1011C167-402.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C167-402/images/1011C167-402.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1077843-asics-gel-kayano-33",
-        "available_size_count": 15
+        "available_size_count": 14
       },
       {
         "id": "1051998",
@@ -273,7 +273,7 @@
         "filename": "variants/1011C167-200.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C167-200/images/1011C167-200.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1051998-asics-gel-kayano-33",
-        "available_size_count": 13
+        "available_size_count": 12
       },
       {
         "id": "1051420",
@@ -283,7 +283,7 @@
         "filename": "variants/1011C167-100.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C167-100/images/1011C167-100.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1051420-asics-gel-kayano-33",
-        "available_size_count": 14
+        "available_size_count": 13
       },
       {
         "id": "1077858",
@@ -318,8 +318,8 @@
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
     "store_sku": "1011C237-020",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 32,
+    "checked_at": "2026-11-30",
+    "available_size_count": 30,
     "store_product_url": "https://www.sportvision.hr/tenisice/1073872-asics-gt-2000-15-gtx",
     "variants": [
       {
@@ -330,7 +330,7 @@
         "filename": "variants/1011C237-020.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C237-020/images/1011C237-020.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1073872-asics-gt-2000-15-gtx",
-        "available_size_count": 11
+        "available_size_count": 10
       },
       {
         "id": "1060158",
@@ -340,7 +340,7 @@
         "filename": "variants/1011C308-250.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C308-250/images/1011C308-250.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1060158-asics-gt-2000-15-tr",
-        "available_size_count": 13
+        "available_size_count": 12
       },
       {
         "id": "1032523",
@@ -355,43 +355,6 @@
     ]
   },
   {
-    "key": "superblast",
-    "model_name": "SUPERBLAST 3",
-    "sku": "1013A177-001",
-    "filename": "superblast.webp",
-    "source_url": "https://www.sportvision.hr/proizvodi/asics",
-    "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A177-001/images/1013A177-001.jpg.webp",
-    "bytes": 0,
-    "store_url": "https://www.sportvision.hr/proizvodi/asics",
-    "store_sku": "1013A177-001",
-    "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 0,
-    "store_product_url": "https://www.sportvision.hr/proizvodi/asics",
-    "variants": [
-      {
-        "id": "70084732",
-        "sku": "1013A177-001",
-        "gender": "unisex",
-        "color": "Crna",
-        "filename": "variants/1013A177-001.webp",
-        "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A177-001/images/1013A177-001.jpg.webp",
-        "store_url": "https://www.sportvision.hr/proizvodi/asics",
-        "available_size_count": 0
-      },
-      {
-        "id": "70084855",
-        "sku": "1013A177-750",
-        "gender": "unisex",
-        "color": "Zelena",
-        "filename": "variants/1013A177-750.webp",
-        "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A177-750/images/1013A177-750.jpg.webp",
-        "store_url": "https://www.sportvision.hr/proizvodi/asics",
-        "available_size_count": 0
-      }
-    ]
-  },
-  {
     "key": "novablast",
     "model_name": "NOVABLAST 6",
     "sku": "1011C243-700",
@@ -402,8 +365,8 @@
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
     "store_sku": "1011C243-700",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 69,
+    "checked_at": "2026-11-30",
+    "available_size_count": 66,
     "store_product_url": "https://www.sportvision.hr/tenisice/1052539-asics-novablast-6",
     "variants": [
       {
@@ -414,7 +377,7 @@
         "filename": "variants/1011C243-700.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C243-700/images/1011C243-700.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1052539-asics-novablast-6",
-        "available_size_count": 13
+        "available_size_count": 12
       },
       {
         "id": "1052449",
@@ -424,7 +387,7 @@
         "filename": "variants/1011C243-001.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C243-001/images/1011C243-001.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1052449-asics-novablast-6",
-        "available_size_count": 13
+        "available_size_count": 12
       },
       {
         "id": "1075369",
@@ -434,7 +397,7 @@
         "filename": "variants/1011C243-102.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C243-102/images/1011C243-102.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1075369-asics-novablast-6",
-        "available_size_count": 11
+        "available_size_count": 10
       },
       {
         "id": "1079403",
@@ -469,39 +432,49 @@
     ]
   },
   {
-    "key": "noosa-tri",
-    "model_name": "NOOSA TRI 16",
-    "sku": "1011B872-301",
-    "filename": "noosa-tri.webp",
+    "key": "dynablast",
+    "model_name": "DYNABLAST 6",
+    "sku": "1011C245-001",
+    "filename": "dynablast.webp",
     "source_url": "https://www.sportvision.hr/proizvodi/asics",
-    "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011B872-301/images/1011B872-301.jpg.webp",
+    "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C245-001/images/1011C245-001.jpg.webp",
     "bytes": 0,
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
-    "store_sku": "1011B872-301",
+    "store_sku": "1011C245-001",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 19,
-    "store_product_url": "https://www.sportvision.hr/tenisice/1025244-asics-noosa-tri-16",
+    "checked_at": "2026-11-30",
+    "available_size_count": 34,
+    "store_product_url": "https://www.sportvision.hr/tenisice/1058502-asics-dynablast-6",
     "variants": [
       {
-        "id": "1025244",
-        "sku": "1011B872-301",
+        "id": "1058502",
+        "sku": "1011C245-001",
         "gender": "men",
-        "color": "Multicolor",
-        "filename": "variants/1011B872-301.webp",
-        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011B872-301/images/1011B872-301.jpg.webp",
-        "store_url": "https://www.sportvision.hr/tenisice/1025244-asics-noosa-tri-16",
-        "available_size_count": 10
+        "color": "Crna",
+        "filename": "variants/1011C245-001.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C245-001/images/1011C245-001.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1058502-asics-dynablast-6",
+        "available_size_count": 12
       },
       {
-        "id": "1026465",
-        "sku": "1012B675-801",
+        "id": "1052524",
+        "sku": "1011C245-400",
+        "gender": "men",
+        "color": "Plava",
+        "filename": "variants/1011C245-400.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C245-400/images/1011C245-400.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1052524-asics-dynablast-6",
+        "available_size_count": 12
+      },
+      {
+        "id": "1058612",
+        "sku": "1012C010-250",
         "gender": "women",
-        "color": "Multicolor",
-        "filename": "variants/1012B675-801.webp",
-        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1012B675-801/images/1012B675-801.jpg.webp",
-        "store_url": "https://www.sportvision.hr/tenisice/1026465-asics-noosa-tri-16",
-        "available_size_count": 9
+        "color": "Bela",
+        "filename": "variants/1012C010-250.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1012C010-250/images/1012C010-250.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1058612-asics-dynablast-6",
+        "available_size_count": 10
       }
     ]
   },
@@ -516,8 +489,8 @@
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
     "store_sku": "1011B984-001",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 23,
+    "checked_at": "2026-11-30",
+    "available_size_count": 22,
     "store_product_url": "https://www.sportvision.hr/tenisice/949839-asics-versablast-4",
     "variants": [
       {
@@ -528,7 +501,7 @@
         "filename": "variants/1011B984-001.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011B984-001/images/1011B984-001.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/949839-asics-versablast-4",
-        "available_size_count": 13
+        "available_size_count": 12
       },
       {
         "id": "1049938",
@@ -543,33 +516,6 @@
     ]
   },
   {
-    "key": "metaspeed",
-    "model_name": "METASPEED SKY TOKYO",
-    "sku": "1013A162-400",
-    "filename": "metaspeed.webp",
-    "source_url": "https://www.sportvision.hr/proizvodi/asics",
-    "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A162-400/images/1013A162-400.jpg.webp",
-    "bytes": 0,
-    "store_url": "https://www.sportvision.hr/proizvodi/asics",
-    "store_sku": "1013A162-400",
-    "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 5,
-    "store_product_url": "https://www.sportvision.hr/proizvodi/asics",
-    "variants": [
-      {
-        "id": "70088219",
-        "sku": "1013A162-400",
-        "gender": "unisex",
-        "color": "Plava",
-        "filename": "variants/1013A162-400.webp",
-        "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A162-400/images/1013A162-400.jpg.webp",
-        "store_url": "https://www.sportvision.hr/proizvodi/asics",
-        "available_size_count": 5
-      }
-    ]
-  },
-  {
     "key": "magic-speed",
     "model_name": "MAGIC SPEED 5",
     "sku": "1013A183-101",
@@ -580,8 +526,8 @@
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
     "store_sku": "1013A183-101",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 13,
+    "checked_at": "2026-11-30",
+    "available_size_count": 12,
     "store_product_url": "https://www.sportvision.hr/tenisice/1052519-asics-magic-speed-5",
     "variants": [
       {
@@ -592,7 +538,7 @@
         "filename": "variants/1013A183-101.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1013A183-101/images/1013A183-101.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1052519-asics-magic-speed-5",
-        "available_size_count": 8
+        "available_size_count": 7
       },
       {
         "id": "1024820",
@@ -607,6 +553,43 @@
     ]
   },
   {
+    "key": "noosa-tri",
+    "model_name": "NOOSA TRI 16",
+    "sku": "1011B872-301",
+    "filename": "noosa-tri.webp",
+    "source_url": "https://www.sportvision.hr/proizvodi/asics",
+    "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011B872-301/images/1011B872-301.jpg.webp",
+    "bytes": 0,
+    "store_url": "https://www.sportvision.hr/proizvodi/asics",
+    "store_sku": "1011B872-301",
+    "available": true,
+    "checked_at": "2026-11-30",
+    "available_size_count": 18,
+    "store_product_url": "https://www.sportvision.hr/tenisice/1025244-asics-noosa-tri-16",
+    "variants": [
+      {
+        "id": "1025244",
+        "sku": "1011B872-301",
+        "gender": "men",
+        "color": "Multicolor",
+        "filename": "variants/1011B872-301.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011B872-301/images/1011B872-301.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1025244-asics-noosa-tri-16",
+        "available_size_count": 9
+      },
+      {
+        "id": "1026465",
+        "sku": "1012B675-801",
+        "gender": "women",
+        "color": "Multicolor",
+        "filename": "variants/1012B675-801.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1012B675-801/images/1012B675-801.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1026465-asics-noosa-tri-16",
+        "available_size_count": 9
+      }
+    ]
+  },
+  {
     "key": "trabuco-max",
     "model_name": "TRABUCO MAX 5",
     "sku": "1011C164-200",
@@ -617,8 +600,8 @@
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
     "store_sku": "1011C164-200",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 27,
+    "checked_at": "2026-11-30",
+    "available_size_count": 30,
     "store_product_url": "https://www.sportvision.hr/tenisice/1059437-asics-trabuco-max-5",
     "variants": [
       {
@@ -629,7 +612,7 @@
         "filename": "variants/1011C164-200.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C164-200/images/1011C164-200.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1059437-asics-trabuco-max-5",
-        "available_size_count": 8
+        "available_size_count": 10
       },
       {
         "id": "1032508",
@@ -639,7 +622,7 @@
         "filename": "variants/1011C164-020.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C164-020/images/1011C164-020.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1032508-asics-trabuco-max-5",
-        "available_size_count": 10
+        "available_size_count": 9
       },
       {
         "id": "1033381",
@@ -649,108 +632,101 @@
         "filename": "variants/1012B937-250.webp",
         "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1012B937-250/images/1012B937-250.jpg.webp",
         "store_url": "https://www.sportvision.hr/tenisice/1033381-asics-trabuco-max-5",
-        "available_size_count": 9
+        "available_size_count": 11
       }
     ]
   },
   {
-    "key": "blazeblast",
-    "model_name": "BLAZEBLAST",
-    "sku": "1011C276-001",
-    "filename": "blazeblast.webp",
+    "key": "trabuco",
+    "model_name": "TRABUCO 14",
+    "sku": "1011C165-002",
+    "filename": "trabuco.webp",
     "source_url": "https://www.sportvision.hr/proizvodi/asics",
-    "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1011C276-001/images/1011C276-001.jpg.webp",
+    "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C165-002/images/1011C165-002.jpg.webp",
     "bytes": 0,
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
-    "store_sku": "1011C276-001",
+    "store_sku": "1011C165-002",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 17,
-    "store_product_url": "https://www.sportvision.hr/proizvodi/asics",
+    "checked_at": "2026-11-30",
+    "available_size_count": 33,
+    "store_product_url": "https://www.sportvision.hr/tenisice/1060173-asics-trabuco-14-gtx",
     "variants": [
       {
-        "id": "70099342",
-        "sku": "1011C276-001",
+        "id": "1060173",
+        "sku": "1011C165-002",
         "gender": "men",
         "color": "Crna",
-        "filename": "variants/1011C276-001.webp",
-        "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1011C276-001/images/1011C276-001.jpg.webp",
-        "store_url": "https://www.sportvision.hr/proizvodi/asics",
+        "filename": "variants/1011C165-002.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C165-002/images/1011C165-002.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1060173-asics-trabuco-14-gtx",
         "available_size_count": 8
       },
       {
-        "id": "70099276",
-        "sku": "1012C037-500",
-        "gender": "women",
-        "color": "Ljubičasta",
-        "filename": "variants/1012C037-500.webp",
-        "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1012C037-500/images/1012C037-500.jpg.webp",
-        "store_url": "https://www.sportvision.hr/proizvodi/asics",
-        "available_size_count": 9
-      }
-    ]
-  },
-  {
-    "key": "fujispeed",
-    "model_name": "FUJISPEED 4",
-    "sku": "1013A179-020",
-    "filename": "fujispeed.webp",
-    "source_url": "https://www.sportvision.hr/proizvodi/asics",
-    "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A179-020/images/1013A179-020.jpg.webp",
-    "bytes": 0,
-    "store_url": "https://www.sportvision.hr/proizvodi/asics",
-    "store_sku": "1013A179-020",
-    "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 10,
-    "store_product_url": "https://www.sportvision.hr/proizvodi/asics",
-    "variants": [
-      {
-        "id": "70069187",
-        "sku": "1013A179-020",
-        "gender": "unisex",
-        "color": "Bež",
-        "filename": "variants/1013A179-020.webp",
-        "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A179-020/images/1013A179-020.jpg.webp",
-        "store_url": "https://www.sportvision.hr/proizvodi/asics",
-        "available_size_count": 2
-      },
-      {
-        "id": "70084865",
-        "sku": "1013A179-750",
-        "gender": "unisex",
+        "id": "1052008",
+        "sku": "1011C166-200",
+        "gender": "men",
         "color": "Zelena",
-        "filename": "variants/1013A179-750.webp",
-        "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A179-750/images/1013A179-750.jpg.webp",
-        "store_url": "https://www.sportvision.hr/proizvodi/asics",
-        "available_size_count": 8
+        "filename": "variants/1011C166-200.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C166-200/images/1011C166-200.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1052008-asics-trabuco-14",
+        "available_size_count": 12
+      },
+      {
+        "id": "1024775",
+        "sku": "1011C166-300",
+        "gender": "men",
+        "color": "Zelena",
+        "filename": "variants/1011C166-300.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C166-300/images/1011C166-300.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1024775-asics-trabuco-14",
+        "available_size_count": 7
+      },
+      {
+        "id": "1024815",
+        "sku": "1012B938-700",
+        "gender": "women",
+        "color": "Roze",
+        "filename": "variants/1012B938-700.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1012B938-700/images/1012B938-700.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1024815-asics-trabuco-14",
+        "available_size_count": 6
       }
     ]
   },
   {
-    "key": "metafuji-trail",
-    "model_name": "METAFUJI TRAIL",
-    "sku": "1013A141-400",
-    "filename": "metafuji-trail.webp",
+    "key": "trabuco-terra",
+    "model_name": "TRABUCO TERRA 3",
+    "sku": "1011C152-020",
+    "filename": "trabuco-terra.webp",
     "source_url": "https://www.sportvision.hr/proizvodi/asics",
-    "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A141-400/images/1013A141-400.jpg.webp",
+    "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C152-020/images/1011C152-020.jpg.webp",
     "bytes": 0,
     "store_url": "https://www.sportvision.hr/proizvodi/asics",
-    "store_sku": "1013A141-400",
+    "store_sku": "1011C152-020",
     "available": true,
-    "checked_at": "2026-11-25",
-    "available_size_count": 6,
-    "store_product_url": "https://www.sportvision.hr/proizvodi/asics",
+    "checked_at": "2026-11-30",
+    "available_size_count": 19,
+    "store_product_url": "https://www.sportvision.hr/tenisice/1025274-asics-trabuco-terra-3",
     "variants": [
       {
-        "id": "70067832",
-        "sku": "1013A141-400",
-        "gender": "unisex",
-        "color": "Plava",
-        "filename": "variants/1013A141-400.webp",
-        "image_url": "https://www.sportvision.rs/files/images/slike_proizvoda/media/101/1013A141-400/images/1013A141-400.jpg.webp",
-        "store_url": "https://www.sportvision.hr/proizvodi/asics",
-        "available_size_count": 6
+        "id": "1025274",
+        "sku": "1011C152-020",
+        "gender": "men",
+        "color": "Bež",
+        "filename": "variants/1011C152-020.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1011C152-020/images/1011C152-020.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1025274-asics-trabuco-terra-3",
+        "available_size_count": 11
+      },
+      {
+        "id": "1025299",
+        "sku": "1012B925-250",
+        "gender": "women",
+        "color": "Bež",
+        "filename": "variants/1012B925-250.webp",
+        "image_url": "https://www.sportvision.hr/files/images/slike_proizvoda/media/101/1012B925-250/images/1012B925-250.jpg.webp",
+        "store_url": "https://www.sportvision.hr/tenisice/1025299-asics-trabuco-terra-3",
+        "available_size_count": 8
       }
     ]
   }

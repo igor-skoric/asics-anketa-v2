@@ -16,7 +16,7 @@ COLOR_CHOICES = (
     ("Multicolor", "Multicolor"),
 )
 
-VARIANT_MAX = 10
+VARIANT_MAX = 40
 
 
 def _photo_widget():
