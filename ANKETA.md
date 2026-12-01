@@ -64,7 +64,7 @@ Izvor istine: `finder/data/hr/links.json` (= klijentov `Linkovi za aplikaciju CR
 
 Svi CTA-ovi su **konkretni `sportvision.hr` product URL-ovi**. Search/fallback ostaje `sportvision.hr/proizvodi/asics`.
 
-Aktivni modeli: gel-nimbus (+ TR), gel-cumulus, **gel-pulse**, gel-kayano, gt-2000 (14/15 TR/GTX), novablast, dynablast, versablast, magic-speed, noosa-tri, trabuco-max, **trabuco 14 (+ GTX)**, **trabuco-terra**. Nedostupno na HR (nije u CRO listi): `superblast`, `metaspeed`, `blazeblast`, `fujispeed`, `metafuji-trail`.
+Aktivni modeli: gel-nimbus (road soft), **gel-nimbus-tr** (trail smooth), gel-cumulus, **gel-pulse**, gel-kayano, gt-2000 (support), **gt-2000-tr** (trail smooth), novablast, dynablast, versablast, magic-speed, noosa-tri, trabuco-max, **trabuco 14 (+ GTX)**, **trabuco-terra**. Nedostupno na HR (nije u CRO listi): `superblast`, `metaspeed`, `blazeblast`, `fujispeed`, `metafuji-trail`.
 
 | # | Putanja | Modeli | Extra |
 |---|---|---|---|
@@ -73,11 +73,11 @@ Aktivni modeli: gel-nimbus (+ TR), gel-cumulus, **gel-pulse**, gel-kayano, gt-20
 | 3 | Asfalt → Brzina → Trening | novablast, dynablast, versablast | — |
 | 4 | Asfalt → Brzina → Utrka | magic-speed, noosa-tri | — |
 | 5 | Trail → Zaštita → Neravan | trabuco-max, trabuco, trabuco-terra | — |
-| 6 | Trail → Zaštita → Prohodan | gel-nimbus, gt-2000 | — |
+| 6 | Trail → Zaštita → Prohodan | gel-nimbus-tr, gt-2000-tr | — |
 | 7 | Trail → Lakoća → Neravan | trabuco, trabuco-terra | — |
-| 8 | Trail → Lakoća → Prohodan | gel-nimbus, gt-2000 | — |
+| 8 | Trail → Lakoća → Prohodan | gel-nimbus-tr, gt-2000-tr | — |
 
-Razlika vs SI: HR nema MEGABLAST; trail ide na Trabuco liniju umesto Fuji/Metafuji; smooth trail koristi Nimbus TR / GT-2000 TR.
+Razlika vs SI: HR nema MEGABLAST; trail ide na Trabuco liniju umesto Fuji/Metafuji; smooth trail koristi **samo** Word TR linkove (`gel-nimbus-tr`, `gt-2000-tr`), ne cele road porodice.
 
 ## Fajlovi po tržištu
 

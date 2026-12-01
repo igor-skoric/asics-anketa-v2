@@ -9,7 +9,7 @@
     "road/speed/race = magic-speed + noosa-tri (bez metaspeed).",
     "trail/protection/technical = trabuco-max + trabuco 14 + trabuco-terra.",
     "trail/light/technical = trabuco 14 + trabuco-terra.",
-    "trail/*/smooth = nimbus TR + gt-2000 TR (isti shoe key-evi kao road).",
+    "trail/*/smooth = samo Word TR linkovi (gel-nimbus-tr + gt-2000-tr), ne cele road porodice.",
     "Search/fallback: sportvision.hr/proizvodi/asics."
   ],
   "shoes": [
@@ -20,9 +20,7 @@
       "filename": "gel-nimbus.webp",
       "search_url": "https://www.sportvision.hr/proizvodi/asics",
       "paths": [
-        "road/comfort/soft",
-        "trail/protection/smooth",
-        "trail/light/smooth"
+        "road/comfort/soft"
       ],
       "products": {
         "men": [
@@ -40,6 +38,27 @@
           "https://www.sportvision.hr/tenisice/1043036-asics-gel-nimbus-28-tr",
           "https://www.sportvision.hr/tenisice/1024800-asics-gel-nimbus-28",
           "https://www.sportvision.hr/tenisice/1024795-asics-gel-nimbus-28"
+        ]
+      }
+    },
+    {
+      "key": "gel-nimbus-tr",
+      "model_name": "GEL-NIMBUS 28 TR",
+      "family_name": "GEL-NIMBUS™ TR",
+      "filename": "gel-nimbus.webp",
+      "search_url": "https://www.sportvision.hr/proizvodi/asics",
+      "paths": [
+        "trail/protection/smooth",
+        "trail/light/smooth"
+      ],
+      "products": {
+        "men": [
+          "https://www.sportvision.hr/tenisice/1059968-asics-gel-nimbus-28-tr",
+          "https://www.sportvision.hr/tenisice/1025133-asics-gel-nimbus-28-tr"
+        ],
+        "women": [
+          "https://www.sportvision.hr/tenisice/1060178-asics-gel-nimbus-28-tr",
+          "https://www.sportvision.hr/tenisice/1043036-asics-gel-nimbus-28-tr"
         ]
       }
     },
@@ -110,9 +129,7 @@
       "filename": "gt-2000.webp",
       "search_url": "https://www.sportvision.hr/proizvodi/asics",
       "paths": [
-        "road/comfort/support",
-        "trail/protection/smooth",
-        "trail/light/smooth"
+        "road/comfort/support"
       ],
       "products": {
         "men": [
@@ -121,6 +138,22 @@
         ],
         "women": [
           "https://www.sportvision.hr/tenisice/1032523-asics-gt-2000-14"
+        ]
+      }
+    },
+    {
+      "key": "gt-2000-tr",
+      "model_name": "GT-2000 15 TR",
+      "family_name": "GT-2000™ TR",
+      "filename": "gt-2000.webp",
+      "search_url": "https://www.sportvision.hr/proizvodi/asics",
+      "paths": [
+        "trail/protection/smooth",
+        "trail/light/smooth"
+      ],
+      "products": {
+        "men": [
+          "https://www.sportvision.hr/tenisice/1060158-asics-gt-2000-15-tr"
         ]
       }
     },
@@ -325,8 +358,8 @@
     },
     "trail/protection/smooth": {
       "shoes": [
-        "gel-nimbus",
-        "gt-2000"
+        "gel-nimbus-tr",
+        "gt-2000-tr"
       ],
       "extras": []
     },
@@ -339,8 +372,8 @@
     },
     "trail/light/smooth": {
       "shoes": [
-        "gel-nimbus",
-        "gt-2000"
+        "gel-nimbus-tr",
+        "gt-2000-tr"
       ],
       "extras": []
     }

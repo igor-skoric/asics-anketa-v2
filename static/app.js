@@ -34,7 +34,7 @@ function pathSlug(){return answers.map(value=>pathNames[value]||value).join('_')
 function pathText(){return answers.map((value,i)=>question(i).options.find(option=>option[0]===value)[1]).join(' → ');}
 const stepShort={road:'Asfalt',trail:'Trail',comfort:'Udobnost',speed:'Brzina',protection:'Zaštita',light:'Lakoća',soft:'Mekan korak',support:'Oslonac',training:'Trening',race:'Trka',technical:'Neravan teren',smooth:'Prohodan teren'};
 const stepCode={road:'asf',trail:'trl',comfort:'udo',speed:'brz',protection:'zas',light:'lak',soft:'mek',support:'osl',training:'tre',race:'trk',technical:'ner',smooth:'pro'};
-const shoeCode={metaspeed:'meta','magic-speed':'magic',superblast:'super',megablast:'mega',novablast:'nova','gel-nimbus':'nimbus','gel-cumulus':'cumul','gel-kayano':'kayano','gel-pulse':'pulse','gt-2000':'gt2000','trabuco-max':'trabu',trabuco:'trbc','trabuco-terra':'terra',fujispeed:'fuji',blazeblast:'blaze','metafuji-trail':'mfuji','noosa-tri':'noosa',dynablast:'dyna',versablast:'versa'};
+const shoeCode={metaspeed:'meta','magic-speed':'magic',superblast:'super',megablast:'mega',novablast:'nova','gel-nimbus':'nimbus','gel-nimbus-tr':'nimtr','gel-cumulus':'cumul','gel-kayano':'kayano','gel-pulse':'pulse','gt-2000':'gt2000','gt-2000-tr':'gt2tr','trabuco-max':'trabu',trabuco:'trbc','trabuco-terra':'terra',fujispeed:'fuji',blazeblast:'blaze','metafuji-trail':'mfuji','noosa-tri':'noosa',dynablast:'dyna',versablast:'versa'};
 const genderCode={men:'m',women:'z',unisex:'u'};
 const analyticsGender={men:'Muške',women:'Ženske',unisex:'Unisex'};
 function quizCode(){return answers.map(value=>stepCode[value]||slug(value).slice(0,3)).join('_');}
@@ -63,7 +63,7 @@ const recommendationModels={
  'trail/light/technical':['fujispeed','metafuji-trail'],
  'trail/light/smooth':['fujispeed','metafuji-trail']
 };
-const familyNames={'metaspeed':'METASPEED™','magic-speed':'MAGIC SPEED™',superblast:'SUPERBLAST™',megablast:'MEGABLAST™',novablast:'NOVABLAST™','gel-nimbus':'GEL-NIMBUS™','gel-cumulus':'GEL-CUMULUS™','gel-kayano':'GEL-KAYANO™','gel-pulse':'GEL-PULSE™','gt-2000':'GT-2000™','trabuco-max':'TRABUCO MAX™',trabuco:'TRABUCO™','trabuco-terra':'TRABUCO TERRA™',fujispeed:'FUJISPEED™',blazeblast:'BLAZEBLAST™','metafuji-trail':'METAFUJI TRAIL™','noosa-tri':'NOOSA TRI™',dynablast:'DYNABLAST™',versablast:'VERSABLAST™'};
+const familyNames={'metaspeed':'METASPEED™','magic-speed':'MAGIC SPEED™',superblast:'SUPERBLAST™',megablast:'MEGABLAST™',novablast:'NOVABLAST™','gel-nimbus':'GEL-NIMBUS™','gel-nimbus-tr':'GEL-NIMBUS™ TR','gel-cumulus':'GEL-CUMULUS™','gel-kayano':'GEL-KAYANO™','gel-pulse':'GEL-PULSE™','gt-2000':'GT-2000™','gt-2000-tr':'GT-2000™ TR','trabuco-max':'TRABUCO MAX™',trabuco:'TRABUCO™','trabuco-terra':'TRABUCO TERRA™',fujispeed:'FUJISPEED™',blazeblast:'BLAZEBLAST™','metafuji-trail':'METAFUJI TRAIL™','noosa-tri':'NOOSA TRI™',dynablast:'DYNABLAST™',versablast:'VERSABLAST™'};
 function fill(template,vars){return String(template).replace(/\{(\w+)\}/g,(_,key)=>vars&&vars[key]!=null?String(vars[key]):'');}
 function genderName(code){return copy.genders[code]||code;}
 function colorName(color){return copy.colors[color]||color;}
