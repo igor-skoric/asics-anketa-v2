@@ -78,13 +78,14 @@ class VariantPanelForm(forms.ModelForm):
 
     class Meta:
         model = Variant
-        fields = ("position", "gender", "color", "sku", "store_url", "photo")
+        fields = ("position", "gender", "color", "sku", "store_url", "available", "photo")
         labels = {
             "position": "Redosled",
             "gender": "Pol",
             "color": "Boja",
             "sku": "Šifra",
             "store_url": "Link ka proizvodu",
+            "available": "Prikazana u anketi",
             "photo": "Slika",
         }
 
@@ -104,13 +105,15 @@ class VariantPanelForm(forms.ModelForm):
         self.fields["store_url"].widget.attrs.setdefault("placeholder", "https://")
         self.fields["position"].widget.attrs.setdefault("min", "1")
         self.fields["position"].widget.attrs.setdefault("inputmode", "numeric")
+        self.fields["available"].widget.attrs.setdefault("class", "variant-available-input")
         _style_controls(self, "position", "gender", "color", "sku", "store_url")
 
         # Empty / new rows must not block save or delete of other variants.
-        for name in ("position", "gender", "color", "sku", "store_url", "photo"):
+        for name in ("position", "gender", "color", "sku", "store_url", "photo", "available"):
             self.fields[name].required = False
         if not existing:
             self.fields["position"].initial = ""
+            self.fields["available"].initial = True
 
     def save(self, commit=True):
         variant = super().save(commit=False)

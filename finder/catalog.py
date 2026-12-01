@@ -64,6 +64,8 @@ def paths_missing_active_shoes(market):
 def _shoe_payload(shoe):
     variants = []
     for variant in shoe.variants.all():
+        if not variant.available:
+            continue
         variants.append(
             {
                 "id": variant.external_id or str(variant.pk),

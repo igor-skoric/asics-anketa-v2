@@ -10,7 +10,8 @@ Jedna patika
 3. Unesi naziv, varijante (pol, boja, šifra, link), sliku po želji.
 4. Pod „Gde se pojavljuje“ označi glavni ili dodatni model na putanjama.
 5. Da skloniš model iz ankete bez brisanja: isključi „Prikazana u anketi“.
-6. Sačuvaj. Lista pokazuje putanje koje ostanu bez aktivne preporuke.
+6. Da skloniš jednu boju/link bez brisanja: na varijanti isključi „U anketi“. Uključi ponovo kad se vrati na stanje.
+7. Sačuvaj. Lista pokazuje putanje koje ostanu bez aktivne preporuke.
 
 Više izmena odjednom (Excel)
 1. Na stranici tržišta: „Preuzmi katalog (.xlsx)“.

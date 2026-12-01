@@ -20,7 +20,7 @@ SHEET_VARIANTS = "Varijante"
 SHEET_PLACES = "Preporuke"
 
 SHOE_HEADERS = ("ID patike", "Ref", "Naziv na kartici", "Puno ime modela", "Prikazana")
-VARIANT_HEADERS = ("ID varijante", "ID patike", "Ref patike", "Redosled", "Pol", "Boja", "Šifra", "Link")
+VARIANT_HEADERS = ("ID varijante", "ID patike", "Ref patike", "Redosled", "Pol", "Boja", "Šifra", "Link", "Prikazana")
 PLACE_HEADERS = ("ID patike", "Ref patike", "Kod putanje", "Uloga")
 
 YES = {"da", "yes", "true", "1", "on"}
@@ -59,11 +59,12 @@ GUIDE_LINES = [
     "3. ID kolone su stabilni identifikatori. Ne menjaj ID ako menjaš naziv ili šifru — inače nastaje duplikat.",
     "4. Prazan ID = novi red. Za novu patiku upiši Ref (npr. NOVO-1) i isti Ref u Varijante/Preporuke.",
     "5. Prazna ćelija = bez izmene postojeće vrednosti. Izostavljen red ne briše zapis.",
-    "6. Prikazana: da ili ne (obavezno za isključenje iz ponude).",
-    "7. Uloga: glavni, dodatni ili ukloni (ukloni skida preporuku sa putanje).",
-    "8. Pol: muške / ženske / unisex. Boja: Plava, Zelena, Bela, Crna, Bež, Roze, Ljubičasta, Multicolor.",
-    "9. Slike se ne menjaju ovim fajlom — ostaju postojeće; nove se dodaju u formi patike.",
-    "10. Uvoz važi samo za tržište sa kog je fajl preuzet.",
+    "6. Prikazana (Patike): da ili ne — isključuje ceo model iz ankete.",
+    "7. Prikazana (Varijante): da ili ne — sakriva jednu boju/link bez brisanja.",
+    "8. Uloga: glavni, dodatni ili ukloni (ukloni skida preporuku sa putanje).",
+    "9. Pol: muške / ženske / unisex. Boja: Plava, Zelena, Bela, Crna, Bež, Roze, Ljubičasta, Multicolor.",
+    "10. Slike se ne menjaju ovim fajlom — ostaju postojeće; nove se dodaju u formi patike.",
+    "11. Uvoz važi samo za tržište sa kog je fajl preuzet.",
 ]
 
 
@@ -110,7 +111,7 @@ def market_revision(market):
         for variant in shoe.variants.order_by("pk"):
             parts.append(
                 f"v:{variant.pk}:{shoe.pk}:{variant.position}:{variant.gender}:{variant.color}:"
-                f"{variant.sku}:{variant.store_url}"
+                f"{variant.sku}:{variant.store_url}:{int(variant.available)}"
             )
         for item in shoe.placements.select_related("recommendation").order_by("pk"):
             parts.append(
@@ -155,6 +156,7 @@ def export_workbook(market) -> bytes:
                     variant.color,
                     variant.sku,
                     variant.store_url,
+                    "da" if variant.available else "ne",
                 ]
             )
 
@@ -392,6 +394,14 @@ def build_preview(market, file_bytes) -> ImportPreview:
         color = _cell(values, variant_headers, "Boja")
         sku = _cell(values, variant_headers, "Šifra")
         store_url = _cell(values, variant_headers, "Link")
+        available = _parse_bool(
+            _cell(values, variant_headers, "Prikazana"),
+            SHEET_VARIANTS,
+            row_number,
+            "Prikazana",
+            preview.errors,
+            required=False,
+        )
         position = _parse_int(position_raw, SHEET_VARIANTS, row_number, "Redosled", preview.errors) if position_raw else None
 
         if color is not None:
@@ -430,6 +440,8 @@ def build_preview(market, file_bytes) -> ImportPreview:
                 fields["sku"] = sku
             if store_url is not None and store_url != variant.store_url:
                 fields["store_url"] = store_url
+            if available is not None and available != variant.available:
+                fields["available"] = available
             if fields:
                 if "sku" in fields:
                     clash = (
@@ -508,6 +520,7 @@ def build_preview(market, file_bytes) -> ImportPreview:
                 "color": color,
                 "sku": sku,
                 "store_url": store_url,
+                "available": True if available is None else available,
             }
         )
         preview.changes.append(
@@ -626,6 +639,7 @@ def apply_preview(market, preview: ImportPreview):
                     color=op["color"],
                     sku=op["sku"],
                     store_url=op["store_url"],
+                    available=op.get("available", True),
                 )
             elif op["action"] == "change":
                 variant = Variant.objects.select_for_update().select_related("shoe").get(pk=op["variant_id"])

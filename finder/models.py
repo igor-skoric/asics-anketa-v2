@@ -146,6 +146,11 @@ class Variant(models.Model):
     filename = models.CharField("Slika iz assets", max_length=200, blank=True)
     photo = models.ImageField("Nova slika", upload_to="variants/", blank=True)
     store_url = models.URLField("Link ka proizvodu", max_length=500)
+    available = models.BooleanField(
+        "Prikazana u anketi",
+        default=True,
+        help_text="Isključi da sakriješ boju/link bez brisanja. Uključi ponovo kad se vrati na stanje.",
+    )
     available_size_count = models.PositiveIntegerField("Broj veličina", default=0)
     position = models.PositiveIntegerField("Redosled", default=1)
 

@@ -16,7 +16,17 @@ admin.site.index_template = "admin/finder_dashboard.html"
 class VariantInline(admin.TabularInline):
     model = Variant
     extra = 1
-    fields = ("position", "gender", "color", "sku", "store_url", "filename", "photo", "available_size_count")
+    fields = (
+        "position",
+        "gender",
+        "color",
+        "sku",
+        "store_url",
+        "available",
+        "filename",
+        "photo",
+        "available_size_count",
+    )
 
 
 class RecommendationItemFormSet(BaseInlineFormSet):

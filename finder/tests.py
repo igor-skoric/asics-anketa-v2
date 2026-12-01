@@ -154,6 +154,7 @@ class CatalogAdminTests(TestCase):
                 "variants-0-sku": "ADMIN-1",
                 "variants-0-filename": "",
                 "variants-0-store_url": "https://www.sportvision.hr/admin-test",
+                "variants-0-available": "on",
                 "variants-0-available_size_count": "1",
                 "variants-0-id": "",
                 "variants-0-shoe": "",
@@ -267,6 +268,8 @@ class SitePanelTests(TestCase):
             data[f"variants-{index}-color"] = variant.color
             data[f"variants-{index}-sku"] = variant.sku
             data[f"variants-{index}-store_url"] = variant.store_url
+            if getattr(variant, "available", True):
+                data[f"variants-{index}-available"] = "on"
             if variant.pk in deleted:
                 data[f"variants-{index}-DELETE"] = "on"
         for offset, row in enumerate(extra or []):
@@ -278,6 +281,8 @@ class SitePanelTests(TestCase):
             data[f"variants-{index}-color"] = row["color"]
             data[f"variants-{index}-sku"] = row["sku"]
             data[f"variants-{index}-store_url"] = row["store_url"]
+            if row.get("available", True):
+                data[f"variants-{index}-available"] = "on"
         for path in AnswerPath.objects.all():
             item = RecommendationItem.objects.filter(shoe=shoe, recommendation__path=path).first()
             data["place_" + path.pk.replace("/", "_")] = item.placement if item else ""
@@ -376,6 +381,7 @@ class SitePanelTests(TestCase):
                 "variants-0-color": "Plava",
                 "variants-0-sku": "PANEL-9",
                 "variants-0-store_url": "https://www.sportvision.si/panel-patika",
+                "variants-0-available": "on",
                 "place_road_comfort_soft": "main",
             },
         )
@@ -440,6 +446,7 @@ class SitePanelTests(TestCase):
                 "variants-0-color": "Crna",
                 "variants-0-sku": "FOTO-1",
                 "variants-0-store_url": "https://www.sportvision.rs/foto-patika",
+                "variants-0-available": "on",
                 "place_road_comfort_soft": "main",
             },
         )
@@ -467,6 +474,33 @@ class SitePanelTests(TestCase):
         shoe.refresh_from_db()
         self.assertFalse(bool(shoe.photo))
         self.assertEqual(shoe.filename, "")
+
+    def test_disabled_variant_stays_saved_but_leaves_quiz(self):
+        from finder.catalog import public_catalog
+        from finder.models import Shoe
+
+        self.editor()
+        self.client.login(username="ana", password="lozinka-ana-123")
+        shoe = Shoe.objects.get(market_id="hr", key="gel-nimbus")
+        variants = list(shoe.variants.order_by("position", "id"))
+        self.assertGreaterEqual(len(variants), 2)
+        victim = variants[0]
+        victim.available = False
+        disabled = self.client.post(f"/panel/hr/{shoe.pk}/", self._shoe_post_data(shoe, variants=variants))
+        self.assertEqual(disabled.status_code, 302, disabled.content.decode()[:2000])
+        victim.refresh_from_db()
+        self.assertFalse(victim.available)
+        self.assertTrue(shoe.variants.filter(pk=victim.pk).exists())
+        product = next(item for item in public_catalog("hr")["products"] if item["key"] == "gel-nimbus")
+        self.assertFalse(any(item["sku"] == victim.sku for item in product["variants"]))
+
+        current = list(shoe.variants.order_by("position", "id"))
+        for item in current:
+            item.available = True
+        restored = self.client.post(f"/panel/hr/{shoe.pk}/", self._shoe_post_data(shoe, variants=current))
+        self.assertEqual(restored.status_code, 302, restored.content.decode()[:2000])
+        victim.refresh_from_db()
+        self.assertTrue(victim.available)
 
     def test_quiz_uses_server_recommendations_without_hardcoded_trail_extra(self):
         script = Path(settings.BASE_DIR, "static", "app.js").read_text(encoding="utf-8")
@@ -518,6 +552,7 @@ class SyncCatalogGuardTests(TestCase):
                 "variants-0-color": "Zelena",
                 "variants-0-sku": "SAFE-1",
                 "variants-0-store_url": "https://www.sportvision.si/sync-safe",
+                "variants-0-available": "on",
                 "place_road_comfort_soft": "main",
             },
         )

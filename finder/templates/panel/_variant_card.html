@@ -1,6 +1,6 @@
 {% load static %}
 {% get_static_prefix as STATIC_PREFIX %}
-<fieldset class="variant-card{% if not form.instance.pk %} variant-card-new{% endif %}">
+<fieldset class="variant-card{% if not form.instance.pk %} variant-card-new{% endif %}{% if form.instance.pk and not form.instance.available %} is-off{% endif %}">
   {% for hidden in form.hidden_fields %}{{ hidden }}{% endfor %}
   <div class="variant-card-top">
     <span class="variant-index">{% if form.instance.pk %}#{{ form.instance.pk }}{% else %}Nova{% endif %}</span>
@@ -9,16 +9,20 @@
     {% else %}
     <span class="variant-meta">Nova varijanta</span>
     {% endif %}
-    {% if form.DELETE %}
     <div class="variant-card-actions">
+      <label class="variant-available" title="Isključi da sakriješ bez brisanja">
+        {{ form.available }}
+        <span>U anketi</span>
+      </label>
+      {% if form.DELETE %}
       <span class="visually-hidden">{{ form.DELETE }}</span>
       <button class="variant-delete" type="button" data-variant-remove>
         {% include "panel/_ico.html" with name="trash" %}
         <span>Ukloni</span>
       </button>
       <button class="variant-undo" type="button" data-variant-undo hidden>Vrati</button>
+      {% endif %}
     </div>
-    {% endif %}
   </div>
   <div class="variant-card-grid">
     <div class="variant-card-photo">

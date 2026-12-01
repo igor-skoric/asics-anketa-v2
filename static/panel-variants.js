@@ -20,6 +20,16 @@
   };
 
   const bindCard = (card) => {
+    const availableInput = card.querySelector('input[name$="-available"]');
+    const syncAvailable = () => {
+      if (!availableInput) return;
+      card.classList.toggle("is-off", !availableInput.checked);
+    };
+    if (availableInput) {
+      availableInput.addEventListener("change", syncAvailable);
+      syncAvailable();
+    }
+
     const removeBtn = card.querySelector("[data-variant-remove]");
     const undoBtn = card.querySelector("[data-variant-undo]");
     const deleteInput = card.querySelector('input[name$="-DELETE"]');

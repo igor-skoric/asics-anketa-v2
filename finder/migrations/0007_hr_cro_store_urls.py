@@ -1,20 +1,16 @@
-"""Uvezi CRO Sport Vision .hr linkove u živi HR katalog."""
+"""Uvezi CRO Sport Vision .hr linkove u živi HR katalog.
+
+Napomena: živi sync je prebačen u 0009, jer 0008 dodaje Variant.available,
+a ORM iz store_sync očekuje tu kolonu. Okruženja koja su već primenila stari
+0007 sync zadržavaju katalog; nova okruženja dobijaju CRO uvoz u 0009.
+"""
 
 from django.db import migrations
 
 
 def apply_hr_cro_catalog(apps, schema_editor):
-    Market = apps.get_model("finder", "Market")
-    if not Market.objects.filter(pk="hr").exists():
-        return
-    from finder.store_sync import sync_market_from_links
-
-    sync_market_from_links(
-        "hr",
-        scrape=False,
-        download_missing_images=False,
-        replace_catalog=True,
-    )
+    # Zadržano kao no-op radi već deployovanih baza. Vidi 0009.
+    return
 
 
 class Migration(migrations.Migration):
