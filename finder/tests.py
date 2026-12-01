@@ -294,6 +294,18 @@ class SitePanelTests(TestCase):
         self.editor()
         self.client.login(username="ana", password="lozinka-ana-123")
         shoe = Shoe.objects.get(market_id="hr", key="gel-nimbus")
+        page = self.client.get(f"/panel/hr/{shoe.pk}/")
+        self.assertContains(page, "Sačuvaj izmene")
+        self.assertContains(page, "Obriši patiku")
+        # Nested forms break save: delete form must stay outside the edit form.
+        html = page.content.decode()
+        delete_at = html.find('action="/panel/hr/%s/obrisi/"' % shoe.pk)
+        if delete_at < 0:
+            delete_at = html.find("obrisi/")
+        edit_at = html.find('class="panel-form panel-edit"')
+        self.assertGreaterEqual(delete_at, 0)
+        self.assertGreaterEqual(edit_at, 0)
+        self.assertLess(delete_at, edit_at)
         updated = self.client.post(f"/panel/hr/{shoe.pk}/", self._shoe_post_data(shoe, family_name="TEST NIMBUS"))
         self.assertEqual(updated.status_code, 302, updated.content.decode()[:2000])
         croatia = self.client.get("/hr/")

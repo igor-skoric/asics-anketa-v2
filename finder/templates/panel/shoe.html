@@ -19,6 +19,19 @@
 
 {% if shoe_form.non_field_errors %}<p class="panel-error">{{ shoe_form.non_field_errors|join:" " }}</p>{% endif %}
 
+{% if shoe.pk %}
+<form class="panel-delete-inline panel-delete-top" method="post" action="{% url 'panel_shoe_delete' market.code shoe.pk %}">
+  {% csrf_token %}
+  <div class="panel-delete-actions">
+    <label class="panel-delete-confirm"><input type="checkbox" name="confirm" required> <span>Potvrđujem</span></label>
+    <button class="reset panel-btn panel-btn-danger" type="submit" title="Trajno uklanja patiku sa tržišta {{ market.country }}">
+      {% include "panel/_ico.html" with name="trash" %}
+      Obriši patiku
+    </button>
+  </div>
+</form>
+{% endif %}
+
 <form class="panel-form panel-edit" method="post" enctype="multipart/form-data">
   {% csrf_token %}
 
@@ -28,18 +41,6 @@
         <h2>Model</h2>
         <p>Naziv na kartici i da li se vidi u anketi.</p>
       </div>
-      {% if shoe.pk %}
-      <form class="panel-delete-inline" method="post" action="{% url 'panel_shoe_delete' market.code shoe.pk %}">
-        {% csrf_token %}
-        <div class="panel-delete-actions">
-          <label class="panel-delete-confirm"><input type="checkbox" name="confirm" required> <span>Potvrđujem</span></label>
-          <button class="reset panel-btn panel-btn-danger" type="submit" title="Trajno uklanja patiku sa tržišta {{ market.country }}">
-            {% include "panel/_ico.html" with name="trash" %}
-            Obriši patiku
-          </button>
-        </div>
-      </form>
-      {% endif %}
     </div>
     <div class="panel-section-body panel-model-grid">
       <div class="panel-fields panel-fields-compact">
@@ -70,11 +71,11 @@
     </div>
   </section>
 
-  <section class="panel-section" data-variant-editor data-max="10">
+  <section class="panel-section" data-variant-editor data-max="40">
     <div class="panel-section-head panel-section-head-row">
       <div>
         <h2>Varijante</h2>
-        <p>Jedna ispod druge, do 10. Ukloni pa sačuvaj.</p>
+        <p>Jedna ispod druge. Isključi „U anketi“ da sakriješ boju bez brisanja.</p>
       </div>
       <button class="reset panel-btn" type="button" data-variant-add>
         {% include "panel/_ico.html" with name="plus" %}
@@ -126,5 +127,5 @@
   </div>
 </form>
 <script src="{% static 'panel-photos.js' %}?v=1" defer></script>
-<script src="{% static 'panel-variants.js' %}?v=2" defer></script>
+<script src="{% static 'panel-variants.js' %}?v=3" defer></script>
 {% endblock %}
